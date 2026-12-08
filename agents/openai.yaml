@@ -1,0 +1,8 @@
+interface:
+  display_name: "Codex 防降智深度模式"
+  short_description: "抑制 Codex 近期模型降智：屏蔽旁白干扰、强制深推与实证验证，并支持本地配置诊断"
+  brand_color: "#2563EB"
+  default_prompt: "Use $codex-anti-degrade to handle this task with full reasoning depth, no optional commentary, and strict verification."
+
+policy:
+  allow_implicit_invocation: true
